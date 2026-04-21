@@ -1,3 +1,45 @@
 .debug {
   border: 2px solid red;
 }
+
+/* ==================== ESTILOS PARA EL BOTÓN DE LIKE ==================== */
+
+#btn-fav {
+    border-color: #dc3545;           /* rojo danger */
+    color: #dc3545;
+    transition: all 0.3s ease;
+}
+
+#btn-fav:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #ff5e6b;
+}
+
+#btn-fav.active,
+#btn-fav.favorito {
+    background-color: transparent !important;
+    color: #ff5e6b !important;
+    border-color: #ff5e6b !important;
+}
+
+#btn-fav i {
+    transition: transform 0.4s ease;
+}
+
+/* Animación del corazón */
+@keyframes heartPop {
+    0%   { transform: scale(1) translateY(0); }
+    40%  { transform: scale(1.7) translateY(-18px); }
+    70%  { transform: scale(1.35) translateY(-8px); }
+    100% { transform: scale(1) translateY(0); }
+}
+
+.heart-like {
+    animation: heartPop 0.65s ease forwards;
+    color: #ff5e6b !important;
+}
+
+/* Hover en lista de favoritos */
+.hover-bg:hover {
+    background-color: rgba(220, 38, 38, 0.15) !important;
+}
